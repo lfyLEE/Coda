@@ -25,7 +25,7 @@ Coda 的插件以 `.codaplugin` 包（本质是 ZIP）分发。为了方便一�
 
 ---
 
-## 三、推荐插件源地址（二选一，可同时添加多个）
+## 三、推荐插件源地址（可同时添加多个）
 
 ### 源 A：GJY1026 官方主源（上游，更新最活跃）
 
@@ -58,8 +58,24 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index-ghproxy.json
 ```
 
+jsDelivr CDN 地址（同一仓库的 CDN 分发，国内访问顺畅，但有缓存延迟）：
+
+```
+https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
+```
+
 - 包含 **18 个插件**：在源 A 基础上额外增加「我的服务器（Navidrome / Jellyfin）」「网易云播客」「WebDAV 网盘」「ASMR 基佬中心」。
 - 适合：网络环境直连 GitHub 困难、或需要连自己 NAS / 服务器音源的用户。
+- 说明：raw 直链与 gh-proxy 备用推送后立即生效；jsDelivr 版有边缘缓存，刚发布的新版可能要等几小时才出现。
+
+### 源 C：Bilibili 专用源（FeoEarth 官方维护）
+
+```
+https://raw.githubusercontent.com/FeoEarth/Codaplugin_Bilibili/main/index.json
+```
+
+- 由 B 站插件作者 FeoEarth 自己维护的仓库，只收录 Bilibili 插件。
+- 适合：想第一时间拿到 B 站插件最新版（音乐区、热歌、合集、多 P 视频、短信 / 扫码登录、收藏夹同步）的用户；直连困难时同样可套 `gh-proxy.org` 前缀使用。
 
 > **只要对应仓库不被删除，插件源地址长期有效。**
 
@@ -141,3 +157,4 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - 参考仓库：
   - 上游主源：<https://github.com/GJY1026/coda-plugins>
   - 衍生源：<https://github.com/meizijiu-18/coda-plugins>
+  - Bilibili 专用源：<https://github.com/FeoEarth/Codaplugin_Bilibili>
